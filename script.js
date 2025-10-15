@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Create skill circles with animation
     createSkillCircles();
     
-        // Handle form submission for Formspree
+    // Handle form submission for Formspree
     const contactForm = document.querySelector('.contact-form');
     if (contactForm) {
         contactForm.addEventListener('submit', function(e) {
